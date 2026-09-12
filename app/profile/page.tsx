@@ -21,7 +21,7 @@ import MinhasPostagens from '../components/MinhasPostagens';
 // Importando os novos componentes que você criou!
 import Toast from '../components/Toast';
 import ConfirmModal from '../components/ConfirmModal';
-
+ 
 export default function ProfilePage() {
   const router = useRouter();
   const fileInputRef = useRef<HTMLInputElement>(null); 
